@@ -1,0 +1,401 @@
+M:\Proyectos GitHub\SoftwareAppOperaciones\WebApiOperaciones_jwt\WebApiOperaciones\bin\Release\net5.0\appsettings.Development.json
+M:\Proyectos GitHub\SoftwareAppOperaciones\WebApiOperaciones_jwt\WebApiOperaciones\bin\Release\net5.0\appsettings.json
+M:\Proyectos GitHub\SoftwareAppOperaciones\WebApiOperaciones_jwt\WebApiOperaciones\bin\Release\net5.0\WebApiOperaciones.exe
+M:\Proyectos GitHub\SoftwareAppOperaciones\WebApiOperaciones_jwt\WebApiOperaciones\bin\Release\net5.0\WebApiOperaciones.deps.json
+M:\Proyectos GitHub\SoftwareAppOperaciones\WebApiOperaciones_jwt\WebApiOperaciones\bin\Release\net5.0\WebApiOperaciones.runtimeconfig.json
+M:\Proyectos GitHub\SoftwareAppOperaciones\WebApiOperaciones_jwt\WebApiOperaciones\bin\Release\net5.0\WebApiOperaciones.runtimeconfig.dev.json
+M:\Proyectos GitHub\SoftwareAppOperaciones\WebApiOperaciones_jwt\WebApiOperaciones\bin\Release\net5.0\WebApiOperaciones.dll
+M:\Proyectos GitHub\SoftwareAppOperaciones\WebApiOperaciones_jwt\WebApiOperaciones\bin\Release\net5.0\ref\WebApiOperaciones.dll
+M:\Proyectos GitHub\SoftwareAppOperaciones\WebApiOperaciones_jwt\WebApiOperaciones\bin\Release\net5.0\WebApiOperaciones.pdb
+M:\Proyectos GitHub\SoftwareAppOperaciones\WebApiOperaciones_jwt\WebApiOperaciones\bin\Release\net5.0\Microsoft.IdentityModel.Abstractions.dll
+M:\Proyectos GitHub\SoftwareAppOperaciones\WebApiOperaciones_jwt\WebApiOperaciones\bin\Release\net5.0\Microsoft.IdentityModel.JsonWebTokens.dll
+M:\Proyectos GitHub\SoftwareAppOperaciones\WebApiOperaciones_jwt\WebApiOperaciones\bin\Release\net5.0\Microsoft.IdentityModel.Logging.dll
+M:\Proyectos GitHub\SoftwareAppOperaciones\WebApiOperaciones_jwt\WebApiOperaciones\bin\Release\net5.0\Microsoft.IdentityModel.Tokens.dll
+M:\Proyectos GitHub\SoftwareAppOperaciones\WebApiOperaciones_jwt\WebApiOperaciones\bin\Release\net5.0\Microsoft.OpenApi.dll
+M:\Proyectos GitHub\SoftwareAppOperaciones\WebApiOperaciones_jwt\WebApiOperaciones\bin\Release\net5.0\Microsoft.Win32.SystemEvents.dll
+M:\Proyectos GitHub\SoftwareAppOperaciones\WebApiOperaciones_jwt\WebApiOperaciones\bin\Release\net5.0\Swashbuckle.AspNetCore.Swagger.dll
+M:\Proyectos GitHub\SoftwareAppOperaciones\WebApiOperaciones_jwt\WebApiOperaciones\bin\Release\net5.0\Swashbuckle.AspNetCore.SwaggerGen.dll
+M:\Proyectos GitHub\SoftwareAppOperaciones\WebApiOperaciones_jwt\WebApiOperaciones\bin\Release\net5.0\Swashbuckle.AspNetCore.SwaggerUI.dll
+M:\Proyectos GitHub\SoftwareAppOperaciones\WebApiOperaciones_jwt\WebApiOperaciones\bin\Release\net5.0\System.Data.SqlClient.dll
+M:\Proyectos GitHub\SoftwareAppOperaciones\WebApiOperaciones_jwt\WebApiOperaciones\bin\Release\net5.0\System.Drawing.Common.dll
+M:\Proyectos GitHub\SoftwareAppOperaciones\WebApiOperaciones_jwt\WebApiOperaciones\bin\Release\net5.0\System.IdentityModel.Tokens.Jwt.dll
+M:\Proyectos GitHub\SoftwareAppOperaciones\WebApiOperaciones_jwt\WebApiOperaciones\bin\Release\net5.0\runtimes\win\lib\netcoreapp3.1\Microsoft.Win32.SystemEvents.dll
+M:\Proyectos GitHub\SoftwareAppOperaciones\WebApiOperaciones_jwt\WebApiOperaciones\bin\Release\net5.0\runtimes\win-arm64\native\sni.dll
+M:\Proyectos GitHub\SoftwareAppOperaciones\WebApiOperaciones_jwt\WebApiOperaciones\bin\Release\net5.0\runtimes\win-x64\native\sni.dll
+M:\Proyectos GitHub\SoftwareAppOperaciones\WebApiOperaciones_jwt\WebApiOperaciones\bin\Release\net5.0\runtimes\win-x86\native\sni.dll
+M:\Proyectos GitHub\SoftwareAppOperaciones\WebApiOperaciones_jwt\WebApiOperaciones\bin\Release\net5.0\runtimes\unix\lib\netcoreapp2.1\System.Data.SqlClient.dll
+M:\Proyectos GitHub\SoftwareAppOperaciones\WebApiOperaciones_jwt\WebApiOperaciones\bin\Release\net5.0\runtimes\win\lib\netcoreapp2.1\System.Data.SqlClient.dll
+M:\Proyectos GitHub\SoftwareAppOperaciones\WebApiOperaciones_jwt\WebApiOperaciones\bin\Release\net5.0\runtimes\unix\lib\netcoreapp3.1\System.Drawing.Common.dll
+M:\Proyectos GitHub\SoftwareAppOperaciones\WebApiOperaciones_jwt\WebApiOperaciones\bin\Release\net5.0\runtimes\win\lib\netcoreapp3.1\System.Drawing.Common.dll
+M:\Proyectos GitHub\SoftwareAppOperaciones\WebApiOperaciones_jwt\WebApiOperaciones\obj\Release\net5.0\WebApiOperaciones.GeneratedMSBuildEditorConfig.editorconfig
+M:\Proyectos GitHub\SoftwareAppOperaciones\WebApiOperaciones_jwt\WebApiOperaciones\obj\Release\net5.0\WebApiOperaciones.AssemblyInfoInputs.cache
+M:\Proyectos GitHub\SoftwareAppOperaciones\WebApiOperaciones_jwt\WebApiOperaciones\obj\Release\net5.0\WebApiOperaciones.AssemblyInfo.cs
+M:\Proyectos GitHub\SoftwareAppOperaciones\WebApiOperaciones_jwt\WebApiOperaciones\obj\Release\net5.0\WebApiOperaciones.csproj.CoreCompileInputs.cache
+M:\Proyectos GitHub\SoftwareAppOperaciones\WebApiOperaciones_jwt\WebApiOperaciones\obj\Release\net5.0\WebApiOperaciones.MvcApplicationPartsAssemblyInfo.cs
+M:\Proyectos GitHub\SoftwareAppOperaciones\WebApiOperaciones_jwt\WebApiOperaciones\obj\Release\net5.0\WebApiOperaciones.MvcApplicationPartsAssemblyInfo.cache
+M:\Proyectos GitHub\SoftwareAppOperaciones\WebApiOperaciones_jwt\WebApiOperaciones\obj\Release\net5.0\staticwebassets\WebApiOperaciones.StaticWebAssets.Manifest.cache
+M:\Proyectos GitHub\SoftwareAppOperaciones\WebApiOperaciones_jwt\WebApiOperaciones\obj\Release\net5.0\staticwebassets\WebApiOperaciones.StaticWebAssets.xml
+M:\Proyectos GitHub\SoftwareAppOperaciones\WebApiOperaciones_jwt\WebApiOperaciones\obj\Release\net5.0\scopedcss\bundle\WebApiOperaciones.styles.css
+M:\Proyectos GitHub\SoftwareAppOperaciones\WebApiOperaciones_jwt\WebApiOperaciones\obj\Release\net5.0\WebApiOperaciones.RazorTargetAssemblyInfo.cache
+M:\Proyectos GitHub\SoftwareAppOperaciones\WebApiOperaciones_jwt\WebApiOperaciones\obj\Release\net5.0\WebApiOperaciones.csproj.CopyComplete
+M:\Proyectos GitHub\SoftwareAppOperaciones\WebApiOperaciones_jwt\WebApiOperaciones\obj\Release\net5.0\WebApiOperaciones.dll
+M:\Proyectos GitHub\SoftwareAppOperaciones\WebApiOperaciones_jwt\WebApiOperaciones\obj\Release\net5.0\ref\WebApiOperaciones.dll
+M:\Proyectos GitHub\SoftwareAppOperaciones\WebApiOperaciones_jwt\WebApiOperaciones\obj\Release\net5.0\WebApiOperaciones.pdb
+M:\Proyectos GitHub\SoftwareAppOperaciones\WebApiOperaciones_jwt\WebApiOperaciones\obj\Release\net5.0\WebApiOperaciones.genruntimeconfig.cache
+M:\Proyectos GitHub\SoftwareAppOperaciones\WebApiOperaciones\WebApiOperaciones\obj\Release\net5.0\WebApiOperaciones.csproj.AssemblyReference.cache
+M:\Proyectos GitHub\SoftwareAppOperaciones\WebApiOperaciones\WebApiOperaciones\obj\Release\net5.0\WebApiOperaciones.GeneratedMSBuildEditorConfig.editorconfig
+M:\Proyectos GitHub\SoftwareAppOperaciones\WebApiOperaciones\WebApiOperaciones\obj\Release\net5.0\WebApiOperaciones.AssemblyInfoInputs.cache
+M:\Proyectos GitHub\SoftwareAppOperaciones\WebApiOperaciones\WebApiOperaciones\obj\Release\net5.0\WebApiOperaciones.AssemblyInfo.cs
+M:\Proyectos GitHub\SoftwareAppOperaciones\WebApiOperaciones\WebApiOperaciones\obj\Release\net5.0\WebApiOperaciones.csproj.CoreCompileInputs.cache
+M:\Proyectos GitHub\SoftwareAppOperaciones\WebApiOperaciones\WebApiOperaciones\obj\Release\net5.0\WebApiOperaciones.MvcApplicationPartsAssemblyInfo.cs
+M:\Proyectos GitHub\SoftwareAppOperaciones\WebApiOperaciones\WebApiOperaciones\obj\Release\net5.0\WebApiOperaciones.MvcApplicationPartsAssemblyInfo.cache
+M:\Proyectos GitHub\SoftwareAppOperaciones\WebApiOperaciones\WebApiOperaciones\bin\Release\net5.0\appsettings.Development.json
+M:\Proyectos GitHub\SoftwareAppOperaciones\WebApiOperaciones\WebApiOperaciones\bin\Release\net5.0\appsettings.json
+M:\Proyectos GitHub\SoftwareAppOperaciones\WebApiOperaciones\WebApiOperaciones\bin\Release\net5.0\WebApiOperaciones.exe
+M:\Proyectos GitHub\SoftwareAppOperaciones\WebApiOperaciones\WebApiOperaciones\bin\Release\net5.0\WebApiOperaciones.deps.json
+M:\Proyectos GitHub\SoftwareAppOperaciones\WebApiOperaciones\WebApiOperaciones\bin\Release\net5.0\WebApiOperaciones.runtimeconfig.json
+M:\Proyectos GitHub\SoftwareAppOperaciones\WebApiOperaciones\WebApiOperaciones\bin\Release\net5.0\WebApiOperaciones.runtimeconfig.dev.json
+M:\Proyectos GitHub\SoftwareAppOperaciones\WebApiOperaciones\WebApiOperaciones\bin\Release\net5.0\WebApiOperaciones.dll
+M:\Proyectos GitHub\SoftwareAppOperaciones\WebApiOperaciones\WebApiOperaciones\bin\Release\net5.0\ref\WebApiOperaciones.dll
+M:\Proyectos GitHub\SoftwareAppOperaciones\WebApiOperaciones\WebApiOperaciones\bin\Release\net5.0\WebApiOperaciones.pdb
+M:\Proyectos GitHub\SoftwareAppOperaciones\WebApiOperaciones\WebApiOperaciones\bin\Release\net5.0\Microsoft.AspNetCore.Authentication.JwtBearer.dll
+M:\Proyectos GitHub\SoftwareAppOperaciones\WebApiOperaciones\WebApiOperaciones\bin\Release\net5.0\Microsoft.IdentityModel.Abstractions.dll
+M:\Proyectos GitHub\SoftwareAppOperaciones\WebApiOperaciones\WebApiOperaciones\bin\Release\net5.0\Microsoft.IdentityModel.JsonWebTokens.dll
+M:\Proyectos GitHub\SoftwareAppOperaciones\WebApiOperaciones\WebApiOperaciones\bin\Release\net5.0\Microsoft.IdentityModel.Logging.dll
+M:\Proyectos GitHub\SoftwareAppOperaciones\WebApiOperaciones\WebApiOperaciones\bin\Release\net5.0\Microsoft.IdentityModel.Protocols.dll
+M:\Proyectos GitHub\SoftwareAppOperaciones\WebApiOperaciones\WebApiOperaciones\bin\Release\net5.0\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+M:\Proyectos GitHub\SoftwareAppOperaciones\WebApiOperaciones\WebApiOperaciones\bin\Release\net5.0\Microsoft.IdentityModel.Tokens.dll
+M:\Proyectos GitHub\SoftwareAppOperaciones\WebApiOperaciones\WebApiOperaciones\bin\Release\net5.0\Microsoft.OpenApi.dll
+M:\Proyectos GitHub\SoftwareAppOperaciones\WebApiOperaciones\WebApiOperaciones\bin\Release\net5.0\Microsoft.Win32.SystemEvents.dll
+M:\Proyectos GitHub\SoftwareAppOperaciones\WebApiOperaciones\WebApiOperaciones\bin\Release\net5.0\Swashbuckle.AspNetCore.Swagger.dll
+M:\Proyectos GitHub\SoftwareAppOperaciones\WebApiOperaciones\WebApiOperaciones\bin\Release\net5.0\Swashbuckle.AspNetCore.SwaggerGen.dll
+M:\Proyectos GitHub\SoftwareAppOperaciones\WebApiOperaciones\WebApiOperaciones\bin\Release\net5.0\Swashbuckle.AspNetCore.SwaggerUI.dll
+M:\Proyectos GitHub\SoftwareAppOperaciones\WebApiOperaciones\WebApiOperaciones\bin\Release\net5.0\System.Data.SqlClient.dll
+M:\Proyectos GitHub\SoftwareAppOperaciones\WebApiOperaciones\WebApiOperaciones\bin\Release\net5.0\System.Drawing.Common.dll
+M:\Proyectos GitHub\SoftwareAppOperaciones\WebApiOperaciones\WebApiOperaciones\bin\Release\net5.0\System.IdentityModel.Tokens.Jwt.dll
+M:\Proyectos GitHub\SoftwareAppOperaciones\WebApiOperaciones\WebApiOperaciones\bin\Release\net5.0\runtimes\win\lib\netcoreapp3.1\Microsoft.Win32.SystemEvents.dll
+M:\Proyectos GitHub\SoftwareAppOperaciones\WebApiOperaciones\WebApiOperaciones\bin\Release\net5.0\runtimes\win-arm64\native\sni.dll
+M:\Proyectos GitHub\SoftwareAppOperaciones\WebApiOperaciones\WebApiOperaciones\bin\Release\net5.0\runtimes\win-x64\native\sni.dll
+M:\Proyectos GitHub\SoftwareAppOperaciones\WebApiOperaciones\WebApiOperaciones\bin\Release\net5.0\runtimes\win-x86\native\sni.dll
+M:\Proyectos GitHub\SoftwareAppOperaciones\WebApiOperaciones\WebApiOperaciones\bin\Release\net5.0\runtimes\unix\lib\netcoreapp2.1\System.Data.SqlClient.dll
+M:\Proyectos GitHub\SoftwareAppOperaciones\WebApiOperaciones\WebApiOperaciones\bin\Release\net5.0\runtimes\win\lib\netcoreapp2.1\System.Data.SqlClient.dll
+M:\Proyectos GitHub\SoftwareAppOperaciones\WebApiOperaciones\WebApiOperaciones\bin\Release\net5.0\runtimes\unix\lib\netcoreapp3.1\System.Drawing.Common.dll
+M:\Proyectos GitHub\SoftwareAppOperaciones\WebApiOperaciones\WebApiOperaciones\bin\Release\net5.0\runtimes\win\lib\netcoreapp3.1\System.Drawing.Common.dll
+M:\Proyectos GitHub\SoftwareAppOperaciones\WebApiOperaciones\WebApiOperaciones\obj\Release\net5.0\staticwebassets\WebApiOperaciones.StaticWebAssets.Manifest.cache
+M:\Proyectos GitHub\SoftwareAppOperaciones\WebApiOperaciones\WebApiOperaciones\obj\Release\net5.0\staticwebassets\WebApiOperaciones.StaticWebAssets.xml
+M:\Proyectos GitHub\SoftwareAppOperaciones\WebApiOperaciones\WebApiOperaciones\obj\Release\net5.0\scopedcss\bundle\WebApiOperaciones.styles.css
+M:\Proyectos GitHub\SoftwareAppOperaciones\WebApiOperaciones\WebApiOperaciones\obj\Release\net5.0\WebApiOperaciones.RazorTargetAssemblyInfo.cache
+M:\Proyectos GitHub\SoftwareAppOperaciones\WebApiOperaciones\WebApiOperaciones\obj\Release\net5.0\WebApiOperaciones.csproj.CopyComplete
+M:\Proyectos GitHub\SoftwareAppOperaciones\WebApiOperaciones\WebApiOperaciones\obj\Release\net5.0\WebApiOperaciones.dll
+M:\Proyectos GitHub\SoftwareAppOperaciones\WebApiOperaciones\WebApiOperaciones\obj\Release\net5.0\ref\WebApiOperaciones.dll
+M:\Proyectos GitHub\SoftwareAppOperaciones\WebApiOperaciones\WebApiOperaciones\obj\Release\net5.0\WebApiOperaciones.pdb
+M:\Proyectos GitHub\SoftwareAppOperaciones\WebApiOperaciones\WebApiOperaciones\obj\Release\net5.0\WebApiOperaciones.genruntimeconfig.cache
+V:\Proyectos GitHub\SoftwareAppOperaciones\WebApiOperaciones\WebApiOperaciones\obj\Release\net5.0\WebApiOperaciones.GeneratedMSBuildEditorConfig.editorconfig
+V:\Proyectos GitHub\SoftwareAppOperaciones\WebApiOperaciones\WebApiOperaciones\obj\Release\net5.0\WebApiOperaciones.AssemblyInfoInputs.cache
+V:\Proyectos GitHub\SoftwareAppOperaciones\WebApiOperaciones\WebApiOperaciones\obj\Release\net5.0\WebApiOperaciones.AssemblyInfo.cs
+V:\Proyectos GitHub\SoftwareAppOperaciones\WebApiOperaciones\WebApiOperaciones\obj\Release\net5.0\WebApiOperaciones.csproj.CoreCompileInputs.cache
+V:\Proyectos GitHub\SoftwareAppOperaciones\WebApiOperaciones\WebApiOperaciones\obj\Release\net5.0\WebApiOperaciones.MvcApplicationPartsAssemblyInfo.cs
+V:\Proyectos GitHub\SoftwareAppOperaciones\WebApiOperaciones\WebApiOperaciones\obj\Release\net5.0\WebApiOperaciones.MvcApplicationPartsAssemblyInfo.cache
+V:\Proyectos GitHub\SoftwareAppOperaciones\WebApiOperaciones\WebApiOperaciones\bin\Release\net5.0\appsettings.Development.json
+V:\Proyectos GitHub\SoftwareAppOperaciones\WebApiOperaciones\WebApiOperaciones\bin\Release\net5.0\appsettings.json
+V:\Proyectos GitHub\SoftwareAppOperaciones\WebApiOperaciones\WebApiOperaciones\bin\Release\net5.0\WebApiOperaciones.exe
+V:\Proyectos GitHub\SoftwareAppOperaciones\WebApiOperaciones\WebApiOperaciones\bin\Release\net5.0\WebApiOperaciones.deps.json
+V:\Proyectos GitHub\SoftwareAppOperaciones\WebApiOperaciones\WebApiOperaciones\bin\Release\net5.0\WebApiOperaciones.runtimeconfig.json
+V:\Proyectos GitHub\SoftwareAppOperaciones\WebApiOperaciones\WebApiOperaciones\bin\Release\net5.0\WebApiOperaciones.runtimeconfig.dev.json
+V:\Proyectos GitHub\SoftwareAppOperaciones\WebApiOperaciones\WebApiOperaciones\bin\Release\net5.0\WebApiOperaciones.dll
+V:\Proyectos GitHub\SoftwareAppOperaciones\WebApiOperaciones\WebApiOperaciones\bin\Release\net5.0\ref\WebApiOperaciones.dll
+V:\Proyectos GitHub\SoftwareAppOperaciones\WebApiOperaciones\WebApiOperaciones\bin\Release\net5.0\WebApiOperaciones.pdb
+V:\Proyectos GitHub\SoftwareAppOperaciones\WebApiOperaciones\WebApiOperaciones\bin\Release\net5.0\Microsoft.AspNetCore.Authentication.JwtBearer.dll
+V:\Proyectos GitHub\SoftwareAppOperaciones\WebApiOperaciones\WebApiOperaciones\bin\Release\net5.0\Microsoft.IdentityModel.Abstractions.dll
+V:\Proyectos GitHub\SoftwareAppOperaciones\WebApiOperaciones\WebApiOperaciones\bin\Release\net5.0\Microsoft.IdentityModel.JsonWebTokens.dll
+V:\Proyectos GitHub\SoftwareAppOperaciones\WebApiOperaciones\WebApiOperaciones\bin\Release\net5.0\Microsoft.IdentityModel.Logging.dll
+V:\Proyectos GitHub\SoftwareAppOperaciones\WebApiOperaciones\WebApiOperaciones\bin\Release\net5.0\Microsoft.IdentityModel.Protocols.dll
+V:\Proyectos GitHub\SoftwareAppOperaciones\WebApiOperaciones\WebApiOperaciones\bin\Release\net5.0\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+V:\Proyectos GitHub\SoftwareAppOperaciones\WebApiOperaciones\WebApiOperaciones\bin\Release\net5.0\Microsoft.IdentityModel.Tokens.dll
+V:\Proyectos GitHub\SoftwareAppOperaciones\WebApiOperaciones\WebApiOperaciones\bin\Release\net5.0\Microsoft.OpenApi.dll
+V:\Proyectos GitHub\SoftwareAppOperaciones\WebApiOperaciones\WebApiOperaciones\bin\Release\net5.0\Microsoft.Win32.SystemEvents.dll
+V:\Proyectos GitHub\SoftwareAppOperaciones\WebApiOperaciones\WebApiOperaciones\bin\Release\net5.0\Swashbuckle.AspNetCore.Swagger.dll
+V:\Proyectos GitHub\SoftwareAppOperaciones\WebApiOperaciones\WebApiOperaciones\bin\Release\net5.0\Swashbuckle.AspNetCore.SwaggerGen.dll
+V:\Proyectos GitHub\SoftwareAppOperaciones\WebApiOperaciones\WebApiOperaciones\bin\Release\net5.0\Swashbuckle.AspNetCore.SwaggerUI.dll
+V:\Proyectos GitHub\SoftwareAppOperaciones\WebApiOperaciones\WebApiOperaciones\bin\Release\net5.0\System.Data.SqlClient.dll
+V:\Proyectos GitHub\SoftwareAppOperaciones\WebApiOperaciones\WebApiOperaciones\bin\Release\net5.0\System.Drawing.Common.dll
+V:\Proyectos GitHub\SoftwareAppOperaciones\WebApiOperaciones\WebApiOperaciones\bin\Release\net5.0\System.IdentityModel.Tokens.Jwt.dll
+V:\Proyectos GitHub\SoftwareAppOperaciones\WebApiOperaciones\WebApiOperaciones\bin\Release\net5.0\runtimes\win\lib\netcoreapp3.1\Microsoft.Win32.SystemEvents.dll
+V:\Proyectos GitHub\SoftwareAppOperaciones\WebApiOperaciones\WebApiOperaciones\bin\Release\net5.0\runtimes\win-arm64\native\sni.dll
+V:\Proyectos GitHub\SoftwareAppOperaciones\WebApiOperaciones\WebApiOperaciones\bin\Release\net5.0\runtimes\win-x64\native\sni.dll
+V:\Proyectos GitHub\SoftwareAppOperaciones\WebApiOperaciones\WebApiOperaciones\bin\Release\net5.0\runtimes\win-x86\native\sni.dll
+V:\Proyectos GitHub\SoftwareAppOperaciones\WebApiOperaciones\WebApiOperaciones\bin\Release\net5.0\runtimes\unix\lib\netcoreapp2.1\System.Data.SqlClient.dll
+V:\Proyectos GitHub\SoftwareAppOperaciones\WebApiOperaciones\WebApiOperaciones\bin\Release\net5.0\runtimes\win\lib\netcoreapp2.1\System.Data.SqlClient.dll
+V:\Proyectos GitHub\SoftwareAppOperaciones\WebApiOperaciones\WebApiOperaciones\bin\Release\net5.0\runtimes\unix\lib\netcoreapp3.1\System.Drawing.Common.dll
+V:\Proyectos GitHub\SoftwareAppOperaciones\WebApiOperaciones\WebApiOperaciones\bin\Release\net5.0\runtimes\win\lib\netcoreapp3.1\System.Drawing.Common.dll
+V:\Proyectos GitHub\SoftwareAppOperaciones\WebApiOperaciones\WebApiOperaciones\obj\Release\net5.0\staticwebassets\WebApiOperaciones.StaticWebAssets.Manifest.cache
+V:\Proyectos GitHub\SoftwareAppOperaciones\WebApiOperaciones\WebApiOperaciones\obj\Release\net5.0\staticwebassets\WebApiOperaciones.StaticWebAssets.xml
+V:\Proyectos GitHub\SoftwareAppOperaciones\WebApiOperaciones\WebApiOperaciones\obj\Release\net5.0\scopedcss\bundle\WebApiOperaciones.styles.css
+V:\Proyectos GitHub\SoftwareAppOperaciones\WebApiOperaciones\WebApiOperaciones\obj\Release\net5.0\WebApiOperaciones.RazorTargetAssemblyInfo.cache
+V:\Proyectos GitHub\SoftwareAppOperaciones\WebApiOperaciones\WebApiOperaciones\obj\Release\net5.0\WebApiOperaciones.csproj.CopyComplete
+V:\Proyectos GitHub\SoftwareAppOperaciones\WebApiOperaciones\WebApiOperaciones\obj\Release\net5.0\WebApiOperaciones.dll
+V:\Proyectos GitHub\SoftwareAppOperaciones\WebApiOperaciones\WebApiOperaciones\obj\Release\net5.0\ref\WebApiOperaciones.dll
+V:\Proyectos GitHub\SoftwareAppOperaciones\WebApiOperaciones\WebApiOperaciones\obj\Release\net5.0\WebApiOperaciones.pdb
+V:\Proyectos GitHub\SoftwareAppOperaciones\WebApiOperaciones\WebApiOperaciones\obj\Release\net5.0\WebApiOperaciones.genruntimeconfig.cache
+V:\Proyectos GitHub\SoftwareAppOperaciones\WebApiOperaciones\WebApiOperaciones\obj\Release\net5.0\WebApiOperaciones.csproj.AssemblyReference.cache
+C:\Users\irvinramos\Source\Repos\PE-WS-OPERATIONS\WebApiOperaciones\WebApiOperaciones\bin\Release\net5.0\appsettings.Development.json
+C:\Users\irvinramos\Source\Repos\PE-WS-OPERATIONS\WebApiOperaciones\WebApiOperaciones\bin\Release\net5.0\appsettings.json
+C:\Users\irvinramos\Source\Repos\PE-WS-OPERATIONS\WebApiOperaciones\WebApiOperaciones\bin\Release\net5.0\WebApiOperaciones.exe
+C:\Users\irvinramos\Source\Repos\PE-WS-OPERATIONS\WebApiOperaciones\WebApiOperaciones\bin\Release\net5.0\WebApiOperaciones.deps.json
+C:\Users\irvinramos\Source\Repos\PE-WS-OPERATIONS\WebApiOperaciones\WebApiOperaciones\bin\Release\net5.0\WebApiOperaciones.runtimeconfig.json
+C:\Users\irvinramos\Source\Repos\PE-WS-OPERATIONS\WebApiOperaciones\WebApiOperaciones\bin\Release\net5.0\WebApiOperaciones.runtimeconfig.dev.json
+C:\Users\irvinramos\Source\Repos\PE-WS-OPERATIONS\WebApiOperaciones\WebApiOperaciones\bin\Release\net5.0\WebApiOperaciones.dll
+C:\Users\irvinramos\Source\Repos\PE-WS-OPERATIONS\WebApiOperaciones\WebApiOperaciones\bin\Release\net5.0\ref\WebApiOperaciones.dll
+C:\Users\irvinramos\Source\Repos\PE-WS-OPERATIONS\WebApiOperaciones\WebApiOperaciones\bin\Release\net5.0\WebApiOperaciones.pdb
+C:\Users\irvinramos\Source\Repos\PE-WS-OPERATIONS\WebApiOperaciones\WebApiOperaciones\bin\Release\net5.0\Microsoft.AspNetCore.Authentication.JwtBearer.dll
+C:\Users\irvinramos\Source\Repos\PE-WS-OPERATIONS\WebApiOperaciones\WebApiOperaciones\bin\Release\net5.0\Microsoft.IdentityModel.Abstractions.dll
+C:\Users\irvinramos\Source\Repos\PE-WS-OPERATIONS\WebApiOperaciones\WebApiOperaciones\bin\Release\net5.0\Microsoft.IdentityModel.JsonWebTokens.dll
+C:\Users\irvinramos\Source\Repos\PE-WS-OPERATIONS\WebApiOperaciones\WebApiOperaciones\bin\Release\net5.0\Microsoft.IdentityModel.Logging.dll
+C:\Users\irvinramos\Source\Repos\PE-WS-OPERATIONS\WebApiOperaciones\WebApiOperaciones\bin\Release\net5.0\Microsoft.IdentityModel.Protocols.dll
+C:\Users\irvinramos\Source\Repos\PE-WS-OPERATIONS\WebApiOperaciones\WebApiOperaciones\bin\Release\net5.0\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+C:\Users\irvinramos\Source\Repos\PE-WS-OPERATIONS\WebApiOperaciones\WebApiOperaciones\bin\Release\net5.0\Microsoft.IdentityModel.Tokens.dll
+C:\Users\irvinramos\Source\Repos\PE-WS-OPERATIONS\WebApiOperaciones\WebApiOperaciones\bin\Release\net5.0\Microsoft.OpenApi.dll
+C:\Users\irvinramos\Source\Repos\PE-WS-OPERATIONS\WebApiOperaciones\WebApiOperaciones\bin\Release\net5.0\Microsoft.Win32.SystemEvents.dll
+C:\Users\irvinramos\Source\Repos\PE-WS-OPERATIONS\WebApiOperaciones\WebApiOperaciones\bin\Release\net5.0\Swashbuckle.AspNetCore.Swagger.dll
+C:\Users\irvinramos\Source\Repos\PE-WS-OPERATIONS\WebApiOperaciones\WebApiOperaciones\bin\Release\net5.0\Swashbuckle.AspNetCore.SwaggerGen.dll
+C:\Users\irvinramos\Source\Repos\PE-WS-OPERATIONS\WebApiOperaciones\WebApiOperaciones\bin\Release\net5.0\Swashbuckle.AspNetCore.SwaggerUI.dll
+C:\Users\irvinramos\Source\Repos\PE-WS-OPERATIONS\WebApiOperaciones\WebApiOperaciones\bin\Release\net5.0\System.Data.SqlClient.dll
+C:\Users\irvinramos\Source\Repos\PE-WS-OPERATIONS\WebApiOperaciones\WebApiOperaciones\bin\Release\net5.0\System.Drawing.Common.dll
+C:\Users\irvinramos\Source\Repos\PE-WS-OPERATIONS\WebApiOperaciones\WebApiOperaciones\bin\Release\net5.0\System.IdentityModel.Tokens.Jwt.dll
+C:\Users\irvinramos\Source\Repos\PE-WS-OPERATIONS\WebApiOperaciones\WebApiOperaciones\bin\Release\net5.0\runtimes\win\lib\netcoreapp3.1\Microsoft.Win32.SystemEvents.dll
+C:\Users\irvinramos\Source\Repos\PE-WS-OPERATIONS\WebApiOperaciones\WebApiOperaciones\bin\Release\net5.0\runtimes\win-arm64\native\sni.dll
+C:\Users\irvinramos\Source\Repos\PE-WS-OPERATIONS\WebApiOperaciones\WebApiOperaciones\bin\Release\net5.0\runtimes\win-x64\native\sni.dll
+C:\Users\irvinramos\Source\Repos\PE-WS-OPERATIONS\WebApiOperaciones\WebApiOperaciones\bin\Release\net5.0\runtimes\win-x86\native\sni.dll
+C:\Users\irvinramos\Source\Repos\PE-WS-OPERATIONS\WebApiOperaciones\WebApiOperaciones\bin\Release\net5.0\runtimes\unix\lib\netcoreapp2.1\System.Data.SqlClient.dll
+C:\Users\irvinramos\Source\Repos\PE-WS-OPERATIONS\WebApiOperaciones\WebApiOperaciones\bin\Release\net5.0\runtimes\win\lib\netcoreapp2.1\System.Data.SqlClient.dll
+C:\Users\irvinramos\Source\Repos\PE-WS-OPERATIONS\WebApiOperaciones\WebApiOperaciones\bin\Release\net5.0\runtimes\unix\lib\netcoreapp3.1\System.Drawing.Common.dll
+C:\Users\irvinramos\Source\Repos\PE-WS-OPERATIONS\WebApiOperaciones\WebApiOperaciones\bin\Release\net5.0\runtimes\win\lib\netcoreapp3.1\System.Drawing.Common.dll
+C:\Users\irvinramos\Source\Repos\PE-WS-OPERATIONS\WebApiOperaciones\WebApiOperaciones\obj\Release\net5.0\WebApiOperaciones.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\irvinramos\Source\Repos\PE-WS-OPERATIONS\WebApiOperaciones\WebApiOperaciones\obj\Release\net5.0\WebApiOperaciones.AssemblyInfoInputs.cache
+C:\Users\irvinramos\Source\Repos\PE-WS-OPERATIONS\WebApiOperaciones\WebApiOperaciones\obj\Release\net5.0\WebApiOperaciones.AssemblyInfo.cs
+C:\Users\irvinramos\Source\Repos\PE-WS-OPERATIONS\WebApiOperaciones\WebApiOperaciones\obj\Release\net5.0\WebApiOperaciones.csproj.CoreCompileInputs.cache
+C:\Users\irvinramos\Source\Repos\PE-WS-OPERATIONS\WebApiOperaciones\WebApiOperaciones\obj\Release\net5.0\WebApiOperaciones.MvcApplicationPartsAssemblyInfo.cs
+C:\Users\irvinramos\Source\Repos\PE-WS-OPERATIONS\WebApiOperaciones\WebApiOperaciones\obj\Release\net5.0\WebApiOperaciones.MvcApplicationPartsAssemblyInfo.cache
+C:\Users\irvinramos\Source\Repos\PE-WS-OPERATIONS\WebApiOperaciones\WebApiOperaciones\obj\Release\net5.0\staticwebassets\WebApiOperaciones.StaticWebAssets.Manifest.cache
+C:\Users\irvinramos\Source\Repos\PE-WS-OPERATIONS\WebApiOperaciones\WebApiOperaciones\obj\Release\net5.0\staticwebassets\WebApiOperaciones.StaticWebAssets.xml
+C:\Users\irvinramos\Source\Repos\PE-WS-OPERATIONS\WebApiOperaciones\WebApiOperaciones\obj\Release\net5.0\scopedcss\bundle\WebApiOperaciones.styles.css
+C:\Users\irvinramos\Source\Repos\PE-WS-OPERATIONS\WebApiOperaciones\WebApiOperaciones\obj\Release\net5.0\WebApiOperaciones.RazorTargetAssemblyInfo.cache
+C:\Users\irvinramos\Source\Repos\PE-WS-OPERATIONS\WebApiOperaciones\WebApiOperaciones\obj\Release\net5.0\WebApiOperaciones.csproj.CopyComplete
+C:\Users\irvinramos\Source\Repos\PE-WS-OPERATIONS\WebApiOperaciones\WebApiOperaciones\obj\Release\net5.0\WebApiOperaciones.dll
+C:\Users\irvinramos\Source\Repos\PE-WS-OPERATIONS\WebApiOperaciones\WebApiOperaciones\obj\Release\net5.0\ref\WebApiOperaciones.dll
+C:\Users\irvinramos\Source\Repos\PE-WS-OPERATIONS\WebApiOperaciones\WebApiOperaciones\obj\Release\net5.0\WebApiOperaciones.pdb
+C:\Users\irvinramos\Source\Repos\PE-WS-OPERATIONS\WebApiOperaciones\WebApiOperaciones\obj\Release\net5.0\WebApiOperaciones.genruntimeconfig.cache
+C:\Users\irvinramos\Source\Repos\PE-WS-OPERATIONS\WebApiOperaciones\WebApiOperaciones\obj\Release\net5.0\WebApiOperaciones.csproj.AssemblyReference.cache
+C:\Users\USER\source\repos\PE-WS-OPERATIONS\WebApiOperaciones\WebApiOperaciones\bin\Release\net5.0\appsettings.Development.json
+C:\Users\USER\source\repos\PE-WS-OPERATIONS\WebApiOperaciones\WebApiOperaciones\bin\Release\net5.0\appsettings.json
+C:\Users\USER\source\repos\PE-WS-OPERATIONS\WebApiOperaciones\WebApiOperaciones\bin\Release\net5.0\WebApiOperaciones.StaticWebAssets.xml
+C:\Users\USER\source\repos\PE-WS-OPERATIONS\WebApiOperaciones\WebApiOperaciones\bin\Release\net5.0\WebApiOperaciones.exe
+C:\Users\USER\source\repos\PE-WS-OPERATIONS\WebApiOperaciones\WebApiOperaciones\bin\Release\net5.0\WebApiOperaciones.deps.json
+C:\Users\USER\source\repos\PE-WS-OPERATIONS\WebApiOperaciones\WebApiOperaciones\bin\Release\net5.0\WebApiOperaciones.runtimeconfig.json
+C:\Users\USER\source\repos\PE-WS-OPERATIONS\WebApiOperaciones\WebApiOperaciones\bin\Release\net5.0\WebApiOperaciones.runtimeconfig.dev.json
+C:\Users\USER\source\repos\PE-WS-OPERATIONS\WebApiOperaciones\WebApiOperaciones\bin\Release\net5.0\WebApiOperaciones.dll
+C:\Users\USER\source\repos\PE-WS-OPERATIONS\WebApiOperaciones\WebApiOperaciones\bin\Release\net5.0\WebApiOperaciones.pdb
+C:\Users\USER\source\repos\PE-WS-OPERATIONS\WebApiOperaciones\WebApiOperaciones\bin\Release\net5.0\Microsoft.AspNetCore.Authentication.JwtBearer.dll
+C:\Users\USER\source\repos\PE-WS-OPERATIONS\WebApiOperaciones\WebApiOperaciones\bin\Release\net5.0\Microsoft.IdentityModel.Abstractions.dll
+C:\Users\USER\source\repos\PE-WS-OPERATIONS\WebApiOperaciones\WebApiOperaciones\bin\Release\net5.0\Microsoft.IdentityModel.JsonWebTokens.dll
+C:\Users\USER\source\repos\PE-WS-OPERATIONS\WebApiOperaciones\WebApiOperaciones\bin\Release\net5.0\Microsoft.IdentityModel.Logging.dll
+C:\Users\USER\source\repos\PE-WS-OPERATIONS\WebApiOperaciones\WebApiOperaciones\bin\Release\net5.0\Microsoft.IdentityModel.Protocols.dll
+C:\Users\USER\source\repos\PE-WS-OPERATIONS\WebApiOperaciones\WebApiOperaciones\bin\Release\net5.0\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+C:\Users\USER\source\repos\PE-WS-OPERATIONS\WebApiOperaciones\WebApiOperaciones\bin\Release\net5.0\Microsoft.IdentityModel.Tokens.dll
+C:\Users\USER\source\repos\PE-WS-OPERATIONS\WebApiOperaciones\WebApiOperaciones\bin\Release\net5.0\Microsoft.OpenApi.dll
+C:\Users\USER\source\repos\PE-WS-OPERATIONS\WebApiOperaciones\WebApiOperaciones\bin\Release\net5.0\Microsoft.Win32.SystemEvents.dll
+C:\Users\USER\source\repos\PE-WS-OPERATIONS\WebApiOperaciones\WebApiOperaciones\bin\Release\net5.0\Swashbuckle.AspNetCore.Swagger.dll
+C:\Users\USER\source\repos\PE-WS-OPERATIONS\WebApiOperaciones\WebApiOperaciones\bin\Release\net5.0\Swashbuckle.AspNetCore.SwaggerGen.dll
+C:\Users\USER\source\repos\PE-WS-OPERATIONS\WebApiOperaciones\WebApiOperaciones\bin\Release\net5.0\Swashbuckle.AspNetCore.SwaggerUI.dll
+C:\Users\USER\source\repos\PE-WS-OPERATIONS\WebApiOperaciones\WebApiOperaciones\bin\Release\net5.0\System.Data.SqlClient.dll
+C:\Users\USER\source\repos\PE-WS-OPERATIONS\WebApiOperaciones\WebApiOperaciones\bin\Release\net5.0\System.Drawing.Common.dll
+C:\Users\USER\source\repos\PE-WS-OPERATIONS\WebApiOperaciones\WebApiOperaciones\bin\Release\net5.0\System.IdentityModel.Tokens.Jwt.dll
+C:\Users\USER\source\repos\PE-WS-OPERATIONS\WebApiOperaciones\WebApiOperaciones\bin\Release\net5.0\runtimes\win\lib\netcoreapp3.1\Microsoft.Win32.SystemEvents.dll
+C:\Users\USER\source\repos\PE-WS-OPERATIONS\WebApiOperaciones\WebApiOperaciones\bin\Release\net5.0\runtimes\win-arm64\native\sni.dll
+C:\Users\USER\source\repos\PE-WS-OPERATIONS\WebApiOperaciones\WebApiOperaciones\bin\Release\net5.0\runtimes\win-x64\native\sni.dll
+C:\Users\USER\source\repos\PE-WS-OPERATIONS\WebApiOperaciones\WebApiOperaciones\bin\Release\net5.0\runtimes\win-x86\native\sni.dll
+C:\Users\USER\source\repos\PE-WS-OPERATIONS\WebApiOperaciones\WebApiOperaciones\bin\Release\net5.0\runtimes\unix\lib\netcoreapp2.1\System.Data.SqlClient.dll
+C:\Users\USER\source\repos\PE-WS-OPERATIONS\WebApiOperaciones\WebApiOperaciones\bin\Release\net5.0\runtimes\win\lib\netcoreapp2.1\System.Data.SqlClient.dll
+C:\Users\USER\source\repos\PE-WS-OPERATIONS\WebApiOperaciones\WebApiOperaciones\bin\Release\net5.0\runtimes\unix\lib\netcoreapp3.1\System.Drawing.Common.dll
+C:\Users\USER\source\repos\PE-WS-OPERATIONS\WebApiOperaciones\WebApiOperaciones\bin\Release\net5.0\runtimes\win\lib\netcoreapp3.1\System.Drawing.Common.dll
+C:\Users\USER\source\repos\PE-WS-OPERATIONS\WebApiOperaciones\WebApiOperaciones\obj\Release\net5.0\WebApiOperaciones.csproj.AssemblyReference.cache
+C:\Users\USER\source\repos\PE-WS-OPERATIONS\WebApiOperaciones\WebApiOperaciones\obj\Release\net5.0\WebApiOperaciones.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\USER\source\repos\PE-WS-OPERATIONS\WebApiOperaciones\WebApiOperaciones\obj\Release\net5.0\WebApiOperaciones.AssemblyInfoInputs.cache
+C:\Users\USER\source\repos\PE-WS-OPERATIONS\WebApiOperaciones\WebApiOperaciones\obj\Release\net5.0\WebApiOperaciones.AssemblyInfo.cs
+C:\Users\USER\source\repos\PE-WS-OPERATIONS\WebApiOperaciones\WebApiOperaciones\obj\Release\net5.0\WebApiOperaciones.csproj.CoreCompileInputs.cache
+C:\Users\USER\source\repos\PE-WS-OPERATIONS\WebApiOperaciones\WebApiOperaciones\obj\Release\net5.0\WebApiOperaciones.MvcApplicationPartsAssemblyInfo.cs
+C:\Users\USER\source\repos\PE-WS-OPERATIONS\WebApiOperaciones\WebApiOperaciones\obj\Release\net5.0\WebApiOperaciones.MvcApplicationPartsAssemblyInfo.cache
+C:\Users\USER\source\repos\PE-WS-OPERATIONS\WebApiOperaciones\WebApiOperaciones\obj\Release\net5.0\scopedcss\bundle\WebApiOperaciones.styles.css
+C:\Users\USER\source\repos\PE-WS-OPERATIONS\WebApiOperaciones\WebApiOperaciones\obj\Release\net5.0\staticwebassets\WebApiOperaciones.StaticWebAssets.Manifest.cache
+C:\Users\USER\source\repos\PE-WS-OPERATIONS\WebApiOperaciones\WebApiOperaciones\obj\Release\net5.0\staticwebassets\WebApiOperaciones.StaticWebAssets.Pack.cache
+C:\Users\USER\source\repos\PE-WS-OPERATIONS\WebApiOperaciones\WebApiOperaciones\obj\Release\net5.0\staticwebassets\msbuild.WebApiOperaciones.Microsoft.AspNetCore.StaticWebAssets.props
+C:\Users\USER\source\repos\PE-WS-OPERATIONS\WebApiOperaciones\WebApiOperaciones\obj\Release\net5.0\staticwebassets\msbuild.build.WebApiOperaciones.props
+C:\Users\USER\source\repos\PE-WS-OPERATIONS\WebApiOperaciones\WebApiOperaciones\obj\Release\net5.0\staticwebassets\msbuild.buildMultiTargeting.WebApiOperaciones.props
+C:\Users\USER\source\repos\PE-WS-OPERATIONS\WebApiOperaciones\WebApiOperaciones\obj\Release\net5.0\staticwebassets\msbuild.buildTransitive.WebApiOperaciones.props
+C:\Users\USER\source\repos\PE-WS-OPERATIONS\WebApiOperaciones\WebApiOperaciones\obj\Release\net5.0\WebApiOperaciones.RazorTargetAssemblyInfo.cache
+C:\Users\USER\source\repos\PE-WS-OPERATIONS\WebApiOperaciones\WebApiOperaciones\obj\Release\net5.0\WebApiOperaciones.csproj.CopyComplete
+C:\Users\USER\source\repos\PE-WS-OPERATIONS\WebApiOperaciones\WebApiOperaciones\obj\Release\net5.0\WebApiOperaciones.dll
+C:\Users\USER\source\repos\PE-WS-OPERATIONS\WebApiOperaciones\WebApiOperaciones\obj\Release\net5.0\refint\WebApiOperaciones.dll
+C:\Users\USER\source\repos\PE-WS-OPERATIONS\WebApiOperaciones\WebApiOperaciones\obj\Release\net5.0\WebApiOperaciones.pdb
+C:\Users\USER\source\repos\PE-WS-OPERATIONS\WebApiOperaciones\WebApiOperaciones\obj\Release\net5.0\WebApiOperaciones.genruntimeconfig.cache
+C:\Users\USER\source\repos\PE-WS-OPERATIONS\WebApiOperaciones\WebApiOperaciones\obj\Release\net5.0\ref\WebApiOperaciones.dll
+C:\Users\USER\source\repos\PersonalTools\WebApiOperaciones\WebApiOperaciones\bin\Release\net5.0\appsettings.Development.json
+C:\Users\USER\source\repos\PersonalTools\WebApiOperaciones\WebApiOperaciones\bin\Release\net5.0\appsettings.json
+C:\Users\USER\source\repos\PersonalTools\WebApiOperaciones\WebApiOperaciones\bin\Release\net5.0\WebApiOperaciones.StaticWebAssets.xml
+C:\Users\USER\source\repos\PersonalTools\WebApiOperaciones\WebApiOperaciones\bin\Release\net5.0\WebApiOperaciones.exe
+C:\Users\USER\source\repos\PersonalTools\WebApiOperaciones\WebApiOperaciones\bin\Release\net5.0\WebApiOperaciones.deps.json
+C:\Users\USER\source\repos\PersonalTools\WebApiOperaciones\WebApiOperaciones\bin\Release\net5.0\WebApiOperaciones.runtimeconfig.json
+C:\Users\USER\source\repos\PersonalTools\WebApiOperaciones\WebApiOperaciones\bin\Release\net5.0\WebApiOperaciones.runtimeconfig.dev.json
+C:\Users\USER\source\repos\PersonalTools\WebApiOperaciones\WebApiOperaciones\bin\Release\net5.0\WebApiOperaciones.dll
+C:\Users\USER\source\repos\PersonalTools\WebApiOperaciones\WebApiOperaciones\bin\Release\net5.0\WebApiOperaciones.pdb
+C:\Users\USER\source\repos\PersonalTools\WebApiOperaciones\WebApiOperaciones\bin\Release\net5.0\Microsoft.AspNetCore.Authentication.JwtBearer.dll
+C:\Users\USER\source\repos\PersonalTools\WebApiOperaciones\WebApiOperaciones\bin\Release\net5.0\Microsoft.IdentityModel.Abstractions.dll
+C:\Users\USER\source\repos\PersonalTools\WebApiOperaciones\WebApiOperaciones\bin\Release\net5.0\Microsoft.IdentityModel.JsonWebTokens.dll
+C:\Users\USER\source\repos\PersonalTools\WebApiOperaciones\WebApiOperaciones\bin\Release\net5.0\Microsoft.IdentityModel.Logging.dll
+C:\Users\USER\source\repos\PersonalTools\WebApiOperaciones\WebApiOperaciones\bin\Release\net5.0\Microsoft.IdentityModel.Protocols.dll
+C:\Users\USER\source\repos\PersonalTools\WebApiOperaciones\WebApiOperaciones\bin\Release\net5.0\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+C:\Users\USER\source\repos\PersonalTools\WebApiOperaciones\WebApiOperaciones\bin\Release\net5.0\Microsoft.IdentityModel.Tokens.dll
+C:\Users\USER\source\repos\PersonalTools\WebApiOperaciones\WebApiOperaciones\bin\Release\net5.0\Microsoft.OpenApi.dll
+C:\Users\USER\source\repos\PersonalTools\WebApiOperaciones\WebApiOperaciones\bin\Release\net5.0\Microsoft.Win32.SystemEvents.dll
+C:\Users\USER\source\repos\PersonalTools\WebApiOperaciones\WebApiOperaciones\bin\Release\net5.0\Swashbuckle.AspNetCore.Swagger.dll
+C:\Users\USER\source\repos\PersonalTools\WebApiOperaciones\WebApiOperaciones\bin\Release\net5.0\Swashbuckle.AspNetCore.SwaggerGen.dll
+C:\Users\USER\source\repos\PersonalTools\WebApiOperaciones\WebApiOperaciones\bin\Release\net5.0\Swashbuckle.AspNetCore.SwaggerUI.dll
+C:\Users\USER\source\repos\PersonalTools\WebApiOperaciones\WebApiOperaciones\bin\Release\net5.0\System.Data.SqlClient.dll
+C:\Users\USER\source\repos\PersonalTools\WebApiOperaciones\WebApiOperaciones\bin\Release\net5.0\System.Drawing.Common.dll
+C:\Users\USER\source\repos\PersonalTools\WebApiOperaciones\WebApiOperaciones\bin\Release\net5.0\System.IdentityModel.Tokens.Jwt.dll
+C:\Users\USER\source\repos\PersonalTools\WebApiOperaciones\WebApiOperaciones\bin\Release\net5.0\runtimes\win\lib\netcoreapp3.1\Microsoft.Win32.SystemEvents.dll
+C:\Users\USER\source\repos\PersonalTools\WebApiOperaciones\WebApiOperaciones\bin\Release\net5.0\runtimes\win-arm64\native\sni.dll
+C:\Users\USER\source\repos\PersonalTools\WebApiOperaciones\WebApiOperaciones\bin\Release\net5.0\runtimes\win-x64\native\sni.dll
+C:\Users\USER\source\repos\PersonalTools\WebApiOperaciones\WebApiOperaciones\bin\Release\net5.0\runtimes\win-x86\native\sni.dll
+C:\Users\USER\source\repos\PersonalTools\WebApiOperaciones\WebApiOperaciones\bin\Release\net5.0\runtimes\unix\lib\netcoreapp2.1\System.Data.SqlClient.dll
+C:\Users\USER\source\repos\PersonalTools\WebApiOperaciones\WebApiOperaciones\bin\Release\net5.0\runtimes\win\lib\netcoreapp2.1\System.Data.SqlClient.dll
+C:\Users\USER\source\repos\PersonalTools\WebApiOperaciones\WebApiOperaciones\bin\Release\net5.0\runtimes\unix\lib\netcoreapp3.1\System.Drawing.Common.dll
+C:\Users\USER\source\repos\PersonalTools\WebApiOperaciones\WebApiOperaciones\bin\Release\net5.0\runtimes\win\lib\netcoreapp3.1\System.Drawing.Common.dll
+C:\Users\USER\source\repos\PersonalTools\WebApiOperaciones\WebApiOperaciones\obj\Release\net5.0\WebApiOperaciones.csproj.AssemblyReference.cache
+C:\Users\USER\source\repos\PersonalTools\WebApiOperaciones\WebApiOperaciones\obj\Release\net5.0\WebApiOperaciones.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\USER\source\repos\PersonalTools\WebApiOperaciones\WebApiOperaciones\obj\Release\net5.0\WebApiOperaciones.AssemblyInfoInputs.cache
+C:\Users\USER\source\repos\PersonalTools\WebApiOperaciones\WebApiOperaciones\obj\Release\net5.0\WebApiOperaciones.AssemblyInfo.cs
+C:\Users\USER\source\repos\PersonalTools\WebApiOperaciones\WebApiOperaciones\obj\Release\net5.0\WebApiOperaciones.csproj.CoreCompileInputs.cache
+C:\Users\USER\source\repos\PersonalTools\WebApiOperaciones\WebApiOperaciones\obj\Release\net5.0\WebApiOperaciones.MvcApplicationPartsAssemblyInfo.cs
+C:\Users\USER\source\repos\PersonalTools\WebApiOperaciones\WebApiOperaciones\obj\Release\net5.0\WebApiOperaciones.MvcApplicationPartsAssemblyInfo.cache
+C:\Users\USER\source\repos\PersonalTools\WebApiOperaciones\WebApiOperaciones\obj\Release\net5.0\scopedcss\bundle\WebApiOperaciones.styles.css
+C:\Users\USER\source\repos\PersonalTools\WebApiOperaciones\WebApiOperaciones\obj\Release\net5.0\staticwebassets\WebApiOperaciones.StaticWebAssets.Manifest.cache
+C:\Users\USER\source\repos\PersonalTools\WebApiOperaciones\WebApiOperaciones\obj\Release\net5.0\staticwebassets\WebApiOperaciones.StaticWebAssets.Pack.cache
+C:\Users\USER\source\repos\PersonalTools\WebApiOperaciones\WebApiOperaciones\obj\Release\net5.0\staticwebassets\msbuild.WebApiOperaciones.Microsoft.AspNetCore.StaticWebAssets.props
+C:\Users\USER\source\repos\PersonalTools\WebApiOperaciones\WebApiOperaciones\obj\Release\net5.0\staticwebassets\msbuild.build.WebApiOperaciones.props
+C:\Users\USER\source\repos\PersonalTools\WebApiOperaciones\WebApiOperaciones\obj\Release\net5.0\staticwebassets\msbuild.buildMultiTargeting.WebApiOperaciones.props
+C:\Users\USER\source\repos\PersonalTools\WebApiOperaciones\WebApiOperaciones\obj\Release\net5.0\staticwebassets\msbuild.buildTransitive.WebApiOperaciones.props
+C:\Users\USER\source\repos\PersonalTools\WebApiOperaciones\WebApiOperaciones\obj\Release\net5.0\WebApiOperaciones.RazorTargetAssemblyInfo.cache
+C:\Users\USER\source\repos\PersonalTools\WebApiOperaciones\WebApiOperaciones\obj\Release\net5.0\WebApiOperaciones.csproj.CopyComplete
+C:\Users\USER\source\repos\PersonalTools\WebApiOperaciones\WebApiOperaciones\obj\Release\net5.0\WebApiOperaciones.dll
+C:\Users\USER\source\repos\PersonalTools\WebApiOperaciones\WebApiOperaciones\obj\Release\net5.0\refint\WebApiOperaciones.dll
+C:\Users\USER\source\repos\PersonalTools\WebApiOperaciones\WebApiOperaciones\obj\Release\net5.0\WebApiOperaciones.pdb
+C:\Users\USER\source\repos\PersonalTools\WebApiOperaciones\WebApiOperaciones\obj\Release\net5.0\WebApiOperaciones.genruntimeconfig.cache
+C:\Users\USER\source\repos\PersonalTools\WebApiOperaciones\WebApiOperaciones\obj\Release\net5.0\ref\WebApiOperaciones.dll
+C:\Users\USER\source\repos\WebService-PersonalTools\WebApiOperaciones\WebApiOperaciones\bin\Release\net5.0\appsettings.Development.json
+C:\Users\USER\source\repos\WebService-PersonalTools\WebApiOperaciones\WebApiOperaciones\bin\Release\net5.0\appsettings.json
+C:\Users\USER\source\repos\WebService-PersonalTools\WebApiOperaciones\WebApiOperaciones\bin\Release\net5.0\WebApiOperaciones.StaticWebAssets.xml
+C:\Users\USER\source\repos\WebService-PersonalTools\WebApiOperaciones\WebApiOperaciones\bin\Release\net5.0\WebApiOperaciones.exe
+C:\Users\USER\source\repos\WebService-PersonalTools\WebApiOperaciones\WebApiOperaciones\bin\Release\net5.0\WebApiOperaciones.deps.json
+C:\Users\USER\source\repos\WebService-PersonalTools\WebApiOperaciones\WebApiOperaciones\bin\Release\net5.0\WebApiOperaciones.runtimeconfig.json
+C:\Users\USER\source\repos\WebService-PersonalTools\WebApiOperaciones\WebApiOperaciones\bin\Release\net5.0\WebApiOperaciones.runtimeconfig.dev.json
+C:\Users\USER\source\repos\WebService-PersonalTools\WebApiOperaciones\WebApiOperaciones\bin\Release\net5.0\WebApiOperaciones.dll
+C:\Users\USER\source\repos\WebService-PersonalTools\WebApiOperaciones\WebApiOperaciones\bin\Release\net5.0\WebApiOperaciones.pdb
+C:\Users\USER\source\repos\WebService-PersonalTools\WebApiOperaciones\WebApiOperaciones\bin\Release\net5.0\Microsoft.AspNetCore.Authentication.JwtBearer.dll
+C:\Users\USER\source\repos\WebService-PersonalTools\WebApiOperaciones\WebApiOperaciones\bin\Release\net5.0\Microsoft.IdentityModel.Abstractions.dll
+C:\Users\USER\source\repos\WebService-PersonalTools\WebApiOperaciones\WebApiOperaciones\bin\Release\net5.0\Microsoft.IdentityModel.JsonWebTokens.dll
+C:\Users\USER\source\repos\WebService-PersonalTools\WebApiOperaciones\WebApiOperaciones\bin\Release\net5.0\Microsoft.IdentityModel.Logging.dll
+C:\Users\USER\source\repos\WebService-PersonalTools\WebApiOperaciones\WebApiOperaciones\bin\Release\net5.0\Microsoft.IdentityModel.Protocols.dll
+C:\Users\USER\source\repos\WebService-PersonalTools\WebApiOperaciones\WebApiOperaciones\bin\Release\net5.0\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+C:\Users\USER\source\repos\WebService-PersonalTools\WebApiOperaciones\WebApiOperaciones\bin\Release\net5.0\Microsoft.IdentityModel.Tokens.dll
+C:\Users\USER\source\repos\WebService-PersonalTools\WebApiOperaciones\WebApiOperaciones\bin\Release\net5.0\Microsoft.OpenApi.dll
+C:\Users\USER\source\repos\WebService-PersonalTools\WebApiOperaciones\WebApiOperaciones\bin\Release\net5.0\Microsoft.Win32.SystemEvents.dll
+C:\Users\USER\source\repos\WebService-PersonalTools\WebApiOperaciones\WebApiOperaciones\bin\Release\net5.0\Swashbuckle.AspNetCore.Swagger.dll
+C:\Users\USER\source\repos\WebService-PersonalTools\WebApiOperaciones\WebApiOperaciones\bin\Release\net5.0\Swashbuckle.AspNetCore.SwaggerGen.dll
+C:\Users\USER\source\repos\WebService-PersonalTools\WebApiOperaciones\WebApiOperaciones\bin\Release\net5.0\Swashbuckle.AspNetCore.SwaggerUI.dll
+C:\Users\USER\source\repos\WebService-PersonalTools\WebApiOperaciones\WebApiOperaciones\bin\Release\net5.0\System.Data.SqlClient.dll
+C:\Users\USER\source\repos\WebService-PersonalTools\WebApiOperaciones\WebApiOperaciones\bin\Release\net5.0\System.Drawing.Common.dll
+C:\Users\USER\source\repos\WebService-PersonalTools\WebApiOperaciones\WebApiOperaciones\bin\Release\net5.0\System.IdentityModel.Tokens.Jwt.dll
+C:\Users\USER\source\repos\WebService-PersonalTools\WebApiOperaciones\WebApiOperaciones\bin\Release\net5.0\runtimes\win\lib\netcoreapp3.1\Microsoft.Win32.SystemEvents.dll
+C:\Users\USER\source\repos\WebService-PersonalTools\WebApiOperaciones\WebApiOperaciones\bin\Release\net5.0\runtimes\win-arm64\native\sni.dll
+C:\Users\USER\source\repos\WebService-PersonalTools\WebApiOperaciones\WebApiOperaciones\bin\Release\net5.0\runtimes\win-x64\native\sni.dll
+C:\Users\USER\source\repos\WebService-PersonalTools\WebApiOperaciones\WebApiOperaciones\bin\Release\net5.0\runtimes\win-x86\native\sni.dll
+C:\Users\USER\source\repos\WebService-PersonalTools\WebApiOperaciones\WebApiOperaciones\bin\Release\net5.0\runtimes\unix\lib\netcoreapp2.1\System.Data.SqlClient.dll
+C:\Users\USER\source\repos\WebService-PersonalTools\WebApiOperaciones\WebApiOperaciones\bin\Release\net5.0\runtimes\win\lib\netcoreapp2.1\System.Data.SqlClient.dll
+C:\Users\USER\source\repos\WebService-PersonalTools\WebApiOperaciones\WebApiOperaciones\bin\Release\net5.0\runtimes\unix\lib\netcoreapp3.1\System.Drawing.Common.dll
+C:\Users\USER\source\repos\WebService-PersonalTools\WebApiOperaciones\WebApiOperaciones\bin\Release\net5.0\runtimes\win\lib\netcoreapp3.1\System.Drawing.Common.dll
+C:\Users\USER\source\repos\WebService-PersonalTools\WebApiOperaciones\WebApiOperaciones\obj\Release\net5.0\WebApiOperaciones.csproj.AssemblyReference.cache
+C:\Users\USER\source\repos\WebService-PersonalTools\WebApiOperaciones\WebApiOperaciones\obj\Release\net5.0\WebApiOperaciones.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\USER\source\repos\WebService-PersonalTools\WebApiOperaciones\WebApiOperaciones\obj\Release\net5.0\WebApiOperaciones.AssemblyInfoInputs.cache
+C:\Users\USER\source\repos\WebService-PersonalTools\WebApiOperaciones\WebApiOperaciones\obj\Release\net5.0\WebApiOperaciones.AssemblyInfo.cs
+C:\Users\USER\source\repos\WebService-PersonalTools\WebApiOperaciones\WebApiOperaciones\obj\Release\net5.0\WebApiOperaciones.csproj.CoreCompileInputs.cache
+C:\Users\USER\source\repos\WebService-PersonalTools\WebApiOperaciones\WebApiOperaciones\obj\Release\net5.0\WebApiOperaciones.MvcApplicationPartsAssemblyInfo.cs
+C:\Users\USER\source\repos\WebService-PersonalTools\WebApiOperaciones\WebApiOperaciones\obj\Release\net5.0\WebApiOperaciones.MvcApplicationPartsAssemblyInfo.cache
+C:\Users\USER\source\repos\WebService-PersonalTools\WebApiOperaciones\WebApiOperaciones\obj\Release\net5.0\scopedcss\bundle\WebApiOperaciones.styles.css
+C:\Users\USER\source\repos\WebService-PersonalTools\WebApiOperaciones\WebApiOperaciones\obj\Release\net5.0\staticwebassets\WebApiOperaciones.StaticWebAssets.Manifest.cache
+C:\Users\USER\source\repos\WebService-PersonalTools\WebApiOperaciones\WebApiOperaciones\obj\Release\net5.0\staticwebassets\WebApiOperaciones.StaticWebAssets.Pack.cache
+C:\Users\USER\source\repos\WebService-PersonalTools\WebApiOperaciones\WebApiOperaciones\obj\Release\net5.0\staticwebassets\msbuild.WebApiOperaciones.Microsoft.AspNetCore.StaticWebAssets.props
+C:\Users\USER\source\repos\WebService-PersonalTools\WebApiOperaciones\WebApiOperaciones\obj\Release\net5.0\staticwebassets\msbuild.build.WebApiOperaciones.props
+C:\Users\USER\source\repos\WebService-PersonalTools\WebApiOperaciones\WebApiOperaciones\obj\Release\net5.0\staticwebassets\msbuild.buildMultiTargeting.WebApiOperaciones.props
+C:\Users\USER\source\repos\WebService-PersonalTools\WebApiOperaciones\WebApiOperaciones\obj\Release\net5.0\staticwebassets\msbuild.buildTransitive.WebApiOperaciones.props
+C:\Users\USER\source\repos\WebService-PersonalTools\WebApiOperaciones\WebApiOperaciones\obj\Release\net5.0\WebApiOperaciones.RazorTargetAssemblyInfo.cache
+C:\Users\USER\source\repos\WebService-PersonalTools\WebApiOperaciones\WebApiOperaciones\obj\Release\net5.0\WebApiOperaciones.csproj.CopyComplete
+C:\Users\USER\source\repos\WebService-PersonalTools\WebApiOperaciones\WebApiOperaciones\obj\Release\net5.0\WebApiOperaciones.dll
+C:\Users\USER\source\repos\WebService-PersonalTools\WebApiOperaciones\WebApiOperaciones\obj\Release\net5.0\refint\WebApiOperaciones.dll
+C:\Users\USER\source\repos\WebService-PersonalTools\WebApiOperaciones\WebApiOperaciones\obj\Release\net5.0\WebApiOperaciones.pdb
+C:\Users\USER\source\repos\WebService-PersonalTools\WebApiOperaciones\WebApiOperaciones\obj\Release\net5.0\WebApiOperaciones.genruntimeconfig.cache
+C:\Users\USER\source\repos\WebService-PersonalTools\WebApiOperaciones\WebApiOperaciones\obj\Release\net5.0\ref\WebApiOperaciones.dll
+D:\WebService-PersonalTools\WebApiOperaciones\WebApiOperaciones\bin\Release\net5.0\appsettings.Development.json
+D:\WebService-PersonalTools\WebApiOperaciones\WebApiOperaciones\bin\Release\net5.0\appsettings.json
+D:\WebService-PersonalTools\WebApiOperaciones\WebApiOperaciones\bin\Release\net5.0\WebApiOperaciones.StaticWebAssets.xml
+D:\WebService-PersonalTools\WebApiOperaciones\WebApiOperaciones\bin\Release\net5.0\WebApiOperaciones.exe
+D:\WebService-PersonalTools\WebApiOperaciones\WebApiOperaciones\bin\Release\net5.0\WebApiOperaciones.deps.json
+D:\WebService-PersonalTools\WebApiOperaciones\WebApiOperaciones\bin\Release\net5.0\WebApiOperaciones.runtimeconfig.json
+D:\WebService-PersonalTools\WebApiOperaciones\WebApiOperaciones\bin\Release\net5.0\WebApiOperaciones.runtimeconfig.dev.json
+D:\WebService-PersonalTools\WebApiOperaciones\WebApiOperaciones\bin\Release\net5.0\WebApiOperaciones.dll
+D:\WebService-PersonalTools\WebApiOperaciones\WebApiOperaciones\bin\Release\net5.0\WebApiOperaciones.pdb
+D:\WebService-PersonalTools\WebApiOperaciones\WebApiOperaciones\bin\Release\net5.0\Microsoft.AspNetCore.Authentication.JwtBearer.dll
+D:\WebService-PersonalTools\WebApiOperaciones\WebApiOperaciones\bin\Release\net5.0\Microsoft.IdentityModel.Abstractions.dll
+D:\WebService-PersonalTools\WebApiOperaciones\WebApiOperaciones\bin\Release\net5.0\Microsoft.IdentityModel.JsonWebTokens.dll
+D:\WebService-PersonalTools\WebApiOperaciones\WebApiOperaciones\bin\Release\net5.0\Microsoft.IdentityModel.Logging.dll
+D:\WebService-PersonalTools\WebApiOperaciones\WebApiOperaciones\bin\Release\net5.0\Microsoft.IdentityModel.Protocols.dll
+D:\WebService-PersonalTools\WebApiOperaciones\WebApiOperaciones\bin\Release\net5.0\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+D:\WebService-PersonalTools\WebApiOperaciones\WebApiOperaciones\bin\Release\net5.0\Microsoft.IdentityModel.Tokens.dll
+D:\WebService-PersonalTools\WebApiOperaciones\WebApiOperaciones\bin\Release\net5.0\Microsoft.OpenApi.dll
+D:\WebService-PersonalTools\WebApiOperaciones\WebApiOperaciones\bin\Release\net5.0\Microsoft.Win32.SystemEvents.dll
+D:\WebService-PersonalTools\WebApiOperaciones\WebApiOperaciones\bin\Release\net5.0\Swashbuckle.AspNetCore.Swagger.dll
+D:\WebService-PersonalTools\WebApiOperaciones\WebApiOperaciones\bin\Release\net5.0\Swashbuckle.AspNetCore.SwaggerGen.dll
+D:\WebService-PersonalTools\WebApiOperaciones\WebApiOperaciones\bin\Release\net5.0\Swashbuckle.AspNetCore.SwaggerUI.dll
+D:\WebService-PersonalTools\WebApiOperaciones\WebApiOperaciones\bin\Release\net5.0\System.Data.SqlClient.dll
+D:\WebService-PersonalTools\WebApiOperaciones\WebApiOperaciones\bin\Release\net5.0\System.Drawing.Common.dll
+D:\WebService-PersonalTools\WebApiOperaciones\WebApiOperaciones\bin\Release\net5.0\System.IdentityModel.Tokens.Jwt.dll
+D:\WebService-PersonalTools\WebApiOperaciones\WebApiOperaciones\bin\Release\net5.0\runtimes\win\lib\netcoreapp3.1\Microsoft.Win32.SystemEvents.dll
+D:\WebService-PersonalTools\WebApiOperaciones\WebApiOperaciones\bin\Release\net5.0\runtimes\win-arm64\native\sni.dll
+D:\WebService-PersonalTools\WebApiOperaciones\WebApiOperaciones\bin\Release\net5.0\runtimes\win-x64\native\sni.dll
+D:\WebService-PersonalTools\WebApiOperaciones\WebApiOperaciones\bin\Release\net5.0\runtimes\win-x86\native\sni.dll
+D:\WebService-PersonalTools\WebApiOperaciones\WebApiOperaciones\bin\Release\net5.0\runtimes\unix\lib\netcoreapp2.1\System.Data.SqlClient.dll
+D:\WebService-PersonalTools\WebApiOperaciones\WebApiOperaciones\bin\Release\net5.0\runtimes\win\lib\netcoreapp2.1\System.Data.SqlClient.dll
+D:\WebService-PersonalTools\WebApiOperaciones\WebApiOperaciones\bin\Release\net5.0\runtimes\unix\lib\netcoreapp3.1\System.Drawing.Common.dll
+D:\WebService-PersonalTools\WebApiOperaciones\WebApiOperaciones\bin\Release\net5.0\runtimes\win\lib\netcoreapp3.1\System.Drawing.Common.dll
+D:\WebService-PersonalTools\WebApiOperaciones\WebApiOperaciones\obj\Release\net5.0\WebApiOperaciones.csproj.AssemblyReference.cache
+D:\WebService-PersonalTools\WebApiOperaciones\WebApiOperaciones\obj\Release\net5.0\WebApiOperaciones.GeneratedMSBuildEditorConfig.editorconfig
+D:\WebService-PersonalTools\WebApiOperaciones\WebApiOperaciones\obj\Release\net5.0\WebApiOperaciones.AssemblyInfoInputs.cache
+D:\WebService-PersonalTools\WebApiOperaciones\WebApiOperaciones\obj\Release\net5.0\WebApiOperaciones.AssemblyInfo.cs
+D:\WebService-PersonalTools\WebApiOperaciones\WebApiOperaciones\obj\Release\net5.0\WebApiOperaciones.csproj.CoreCompileInputs.cache
+D:\WebService-PersonalTools\WebApiOperaciones\WebApiOperaciones\obj\Release\net5.0\WebApiOperaciones.MvcApplicationPartsAssemblyInfo.cs
+D:\WebService-PersonalTools\WebApiOperaciones\WebApiOperaciones\obj\Release\net5.0\WebApiOperaciones.MvcApplicationPartsAssemblyInfo.cache
+D:\WebService-PersonalTools\WebApiOperaciones\WebApiOperaciones\obj\Release\net5.0\WebApiOperaciones.sourcelink.json
+D:\WebService-PersonalTools\WebApiOperaciones\WebApiOperaciones\obj\Release\net5.0\WebApiOperaciones.RazorTargetAssemblyInfo.cache
+D:\WebService-PersonalTools\WebApiOperaciones\WebApiOperaciones\obj\Release\net5.0\scopedcss\bundle\WebApiOperaciones.styles.css
+D:\WebService-PersonalTools\WebApiOperaciones\WebApiOperaciones\obj\Release\net5.0\staticwebassets\WebApiOperaciones.StaticWebAssets.Manifest.cache
+D:\WebService-PersonalTools\WebApiOperaciones\WebApiOperaciones\obj\Release\net5.0\staticwebassets\WebApiOperaciones.StaticWebAssets.Pack.cache
+D:\WebService-PersonalTools\WebApiOperaciones\WebApiOperaciones\obj\Release\net5.0\staticwebassets\msbuild.WebApiOperaciones.Microsoft.AspNetCore.StaticWebAssets.props
+D:\WebService-PersonalTools\WebApiOperaciones\WebApiOperaciones\obj\Release\net5.0\staticwebassets\msbuild.build.WebApiOperaciones.props
+D:\WebService-PersonalTools\WebApiOperaciones\WebApiOperaciones\obj\Release\net5.0\staticwebassets\msbuild.buildMultiTargeting.WebApiOperaciones.props
+D:\WebService-PersonalTools\WebApiOperaciones\WebApiOperaciones\obj\Release\net5.0\staticwebassets\msbuild.buildTransitive.WebApiOperaciones.props
+D:\WebService-PersonalTools\WebApiOperaciones\WebApiOperaciones\obj\Release\net5.0\WebApiOp.1E25B776.Up2Date
+D:\WebService-PersonalTools\WebApiOperaciones\WebApiOperaciones\obj\Release\net5.0\WebApiOperaciones.dll
+D:\WebService-PersonalTools\WebApiOperaciones\WebApiOperaciones\obj\Release\net5.0\refint\WebApiOperaciones.dll
+D:\WebService-PersonalTools\WebApiOperaciones\WebApiOperaciones\obj\Release\net5.0\WebApiOperaciones.pdb
+D:\WebService-PersonalTools\WebApiOperaciones\WebApiOperaciones\obj\Release\net5.0\WebApiOperaciones.genruntimeconfig.cache
+D:\WebService-PersonalTools\WebApiOperaciones\WebApiOperaciones\obj\Release\net5.0\ref\WebApiOperaciones.dll

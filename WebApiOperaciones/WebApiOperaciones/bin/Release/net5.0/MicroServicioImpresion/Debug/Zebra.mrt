@@ -1,0 +1,174 @@
+﻿<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<StiSerializer version="1.02" type="Net" application="StiReport">
+  <Dictionary Ref="1" type="Dictionary" isKey="true">
+    <BusinessObjects isList="true" count="0" />
+    <Databases isList="true" count="0" />
+    <DataSources isList="true" count="3">
+      <series Ref="2" type="DataTableSource" isKey="true">
+        <Alias>series</Alias>
+        <Columns isList="true" count="2">
+          <value>series,System.String</value>
+          <value>producto,System.String</value>
+        </Columns>
+        <Dictionary isRef="1" />
+        <Name>series</Name>
+        <NameInSource>bd.series</NameInSource>
+      </series>
+      <TmpProducto Ref="3" type="DataTableSource" isKey="true">
+        <Alias>TmpProducto</Alias>
+        <Columns isList="true" count="14">
+          <value>idprod,System.Int32</value>
+          <value>codigo_barras,System.String</value>
+          <value>producto,System.String</value>
+          <value>presentacion_minima,System.String</value>
+          <value>linea,System.String</value>
+          <value>grupo,System.String</value>
+          <value>stockdisponible,System.Decimal</value>
+          <value>preccom,System.Decimal</value>
+          <value>precvta1,System.Decimal</value>
+          <value>precvta,System.Decimal</value>
+          <value>ubica_prod,System.String</value>
+          <value>seleccione,System.Boolean</value>
+          <value>estado,System.Boolean</value>
+          <value>tipo,System.String</value>
+        </Columns>
+        <Dictionary isRef="1" />
+        <Name>TmpProducto</Name>
+        <NameInSource>bd.TmpProducto</NameInSource>
+      </TmpProducto>
+      <tbdatosempresa Ref="4" type="DataTableSource" isKey="true">
+        <Alias>tbdatosempresa</Alias>
+        <Columns isList="true" count="20">
+          <value>_ruc,System.String</value>
+          <value>_razonsocia,System.String</value>
+          <value>_direccion_fiscal,System.String</value>
+          <value>_telefono,System.String</value>
+          <value>_celular,System.String</value>
+          <value>_cuentabcp,System.String</value>
+          <value>_bancobcpanombre,System.String</value>
+          <value>_correo,System.String</value>
+          <value>_web,System.String</value>
+          <value>_textoalfinal,System.String</value>
+          <value>_imagen_documento,System.Byte[]</value>
+          <value>_nombresistema,System.String</value>
+          <value>_version,System.String</value>
+          <value>_correosoporte,System.String</value>
+          <value>_websistema,System.String</value>
+          <value>_whatsapp,System.String</value>
+          <value>_celularempresa,System.String</value>
+          <value>_editar_reporte,System.Boolean</value>
+          <value>_igv_predeterminado,System.Boolean</value>
+          <value>_direccion,System.String</value>
+        </Columns>
+        <Dictionary isRef="1" />
+        <Name>tbdatosempresa</Name>
+        <NameInSource>bd.tbdatosempresa</NameInSource>
+      </tbdatosempresa>
+    </DataSources>
+    <Relations isList="true" count="0" />
+    <Report isRef="0" />
+    <Variables isList="true" count="0" />
+  </Dictionary>
+  <EngineVersion>EngineV2</EngineVersion>
+  <GlobalizationStrings isList="true" count="0" />
+  <MetaTags isList="true" count="0" />
+  <Pages isList="true" count="1">
+    <Page1 Ref="5" type="Page" isKey="true">
+      <Border>None;Black;2;Solid;False;4;Black</Border>
+      <Brush>Transparent</Brush>
+      <Columns>1</Columns>
+      <Components isList="true" count="2">
+        <BarCode1 Ref="6" type="Stimulsoft.Report.BarCodes.StiBarCode" isKey="true">
+          <AutoScale>True</AutoScale>
+          <BackColor>White</BackColor>
+          <BarCodeType Ref="7" type="Stimulsoft.Report.BarCodes.StiCode128AutoBarCodeType" isKey="true" />
+          <Border>AdvBlack;1;None;Black;1;None;Black;1;None;Black;1;None;False;2;Black</Border>
+          <ClientRectangle>0.31,0.62,4.2,1.2</ClientRectangle>
+          <Code>48171367</Code>
+          <Conditions isList="true" count="0" />
+          <Font>Arial Narrow,8.25,Bold,Point,False,0</Font>
+          <ForeColor>Black</ForeColor>
+          <Guid>85b7fc2027204e49b4ea1c3a6963f689</Guid>
+          <HorAlignment>Center</HorAlignment>
+          <Name>BarCode1</Name>
+          <Page isRef="5" />
+          <Parent isRef="5" />
+          <VertAlignment>Center</VertAlignment>
+        </BarCode1>
+        <Text3 Ref="8" type="Text" isKey="true">
+          <Border>AdvBlack;1;None;Black;1;None;Black;1;None;Black;1;None;False;2;Black</Border>
+          <Brush>White</Brush>
+          <ClientRectangle>0.25,0.17,4.6,0.4</ClientRectangle>
+          <Conditions isList="true" count="0" />
+          <Font>Arial,7,Bold</Font>
+          <Guid>f0e18b12f8714c12af087aadd66ce3b5</Guid>
+          <HorAlignment>Center</HorAlignment>
+          <Margins>0,0,0,0</Margins>
+          <Name>Text3</Name>
+          <Page isRef="5" />
+          <Parent isRef="5" />
+          <Text>PLANTACIONES DEL SOL</Text>
+          <TextBrush>Black</TextBrush>
+          <Type>Expression</Type>
+          <VertAlignment>Bottom</VertAlignment>
+        </Text3>
+      </Components>
+      <Conditions isList="true" count="0" />
+      <Guid>92e604f3ba4b42eab217f8a9df211133</Guid>
+      <Margins>0,0,0,0</Margins>
+      <Name>Page1</Name>
+      <PageHeight>2.6</PageHeight>
+      <PageWidth>5</PageWidth>
+      <Report isRef="0" />
+      <Watermark Ref="9" type="Stimulsoft.Report.Components.StiWatermark" isKey="true">
+        <Font>Arial,100</Font>
+        <TextBrush>[50:0:0:0]</TextBrush>
+      </Watermark>
+    </Page1>
+  </Pages>
+  <PreviewSettings>268435455</PreviewSettings>
+  <PrinterSettings Ref="10" type="Stimulsoft.Report.Print.StiPrinterSettings" isKey="true" />
+  <ReferencedAssemblies isList="true" count="8">
+    <value>System.Dll</value>
+    <value>System.Drawing.Dll</value>
+    <value>System.Windows.Forms.Dll</value>
+    <value>System.Data.Dll</value>
+    <value>System.Xml.Dll</value>
+    <value>Stimulsoft.Controls.Dll</value>
+    <value>Stimulsoft.Base.Dll</value>
+    <value>Stimulsoft.Report.Dll</value>
+  </ReferencedAssemblies>
+  <ReportAlias>Report</ReportAlias>
+  <ReportChanged>4/12/2022 3:56:31 PM</ReportChanged>
+  <ReportCreated>2/2/2018 11:43:19 AM</ReportCreated>
+  <ReportFile>M:\Proyectos GitHub\SoftwareAppOperaciones\WebApiOperaciones\WebApiOperaciones\bin\Debug\Zebra.mrt</ReportFile>
+  <ReportGuid>60eb483b5ca94fe8af7f3c875e4c4928</ReportGuid>
+  <ReportName>Report</ReportName>
+  <ReportUnit>Centimeters</ReportUnit>
+  <ReportVersion>2016.1.0</ReportVersion>
+  <Script>using System;
+using System.Drawing;
+using System.Windows.Forms;
+using System.Data;
+using Stimulsoft.Controls;
+using Stimulsoft.Base.Drawing;
+using Stimulsoft.Report;
+using Stimulsoft.Report.Dialogs;
+using Stimulsoft.Report.Components;
+
+namespace Reports
+{
+    public class Report : Stimulsoft.Report.StiReport
+    {
+        public Report()        {
+            this.InitializeComponent();
+        }
+
+        #region StiReport Designer generated code - do not modify
+		#endregion StiReport Designer generated code - do not modify
+    }
+}
+</Script>
+  <ScriptLanguage>CSharp</ScriptLanguage>
+  <Styles isList="true" count="0" />
+</StiSerializer>
